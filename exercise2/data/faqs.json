@@ -1,0 +1,12 @@
+[
+  {"question": "How do I return an item?", "answer": "You can return any unused item within 30 days. Go to My Orders, choose the item and click Return to get a free return label."},
+  {"question": "When will I get my refund?", "answer": "Refunds are sent to your original payment method within 5-7 business days after we receive the returned item."},
+  {"question": "How long does shipping take?", "answer": "Standard shipping takes 3-5 business days. Express shipping takes 1-2 business days."},
+  {"question": "How much does shipping cost?", "answer": "Shipping is free on orders over $50. Below that, standard shipping costs $4.99 and express costs $9.99."},
+  {"question": "Which payment methods do you accept?", "answer": "We accept Visa, Mastercard, American Express, PayPal and UPI."},
+  {"question": "Can I cancel my order?", "answer": "You can cancel an order from My Orders until it has shipped. After shipping, please return it instead."},
+  {"question": "Do you ship internationally?", "answer": "Yes, we ship to over 40 countries. International delivery takes 7-14 business days."},
+  {"question": "How do I reset my password?", "answer": "Click Forgot password on the login page and follow the link we email you."},
+  {"question": "Can I change my delivery address?", "answer": "You can change the address from My Orders as long as the order has not shipped yet."},
+  {"question": "How do I contact customer support?", "answer": "Email support@example.com or use live chat, available 9am-9pm every day."}
+]
