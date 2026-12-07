@@ -11,4 +11,3 @@ Each folder has its own README with setup, design choices, sample output and lim
 
 - **Exercise 1:** Ultralytics YOLO11n (COCO-pretrained), ByteTrack, OpenCV
 - **Exercise 2:** Groq API (`openai/gpt-oss-120b`) for tool calling, Chroma vector store, `all-MiniLM-L6-v2` embeddings (Chroma's built-in ONNX version), FastAPI, SQLite
-- **AI coding assistant:** Claude Code, used for debugging, code and README writing
