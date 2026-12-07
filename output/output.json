@@ -1,0 +1,200 @@
+{
+    "video": "practical_video.mp4",
+    "total_unique_objects": 38,
+    "objects": [
+        {
+            "id": 1,
+            "product_name": "bottle",
+            "first_seen_sec": 0.07
+        },
+        {
+            "id": 6,
+            "product_name": "bottle",
+            "first_seen_sec": 2.35
+        },
+        {
+            "id": 7,
+            "product_name": "bottle",
+            "first_seen_sec": 3.02
+        },
+        {
+            "id": 8,
+            "product_name": "bottle",
+            "first_seen_sec": 3.89
+        },
+        {
+            "id": 9,
+            "product_name": "bottle",
+            "first_seen_sec": 3.89
+        },
+        {
+            "id": 11,
+            "product_name": "bottle",
+            "first_seen_sec": 3.89
+        },
+        {
+            "id": 12,
+            "product_name": "bottle",
+            "first_seen_sec": 3.89
+        },
+        {
+            "id": 14,
+            "product_name": "bottle",
+            "first_seen_sec": 3.96
+        },
+        {
+            "id": 15,
+            "product_name": "bottle",
+            "first_seen_sec": 3.99
+        },
+        {
+            "id": 17,
+            "product_name": "bottle",
+            "first_seen_sec": 4.19
+        },
+        {
+            "id": 18,
+            "product_name": "bottle",
+            "first_seen_sec": 4.73
+        },
+        {
+            "id": 19,
+            "product_name": "bottle",
+            "first_seen_sec": 4.73
+        },
+        {
+            "id": 20,
+            "product_name": "bottle",
+            "first_seen_sec": 4.93
+        },
+        {
+            "id": 23,
+            "product_name": "bottle",
+            "first_seen_sec": 5.16
+        },
+        {
+            "id": 24,
+            "product_name": "bottle",
+            "first_seen_sec": 5.23
+        },
+        {
+            "id": 26,
+            "product_name": "bottle",
+            "first_seen_sec": 5.3
+        },
+        {
+            "id": 30,
+            "product_name": "bottle",
+            "first_seen_sec": 5.73
+        },
+        {
+            "id": 31,
+            "product_name": "bottle",
+            "first_seen_sec": 5.83
+        },
+        {
+            "id": 32,
+            "product_name": "bottle",
+            "first_seen_sec": 5.83
+        },
+        {
+            "id": 33,
+            "product_name": "bottle",
+            "first_seen_sec": 5.87
+        },
+        {
+            "id": 34,
+            "product_name": "bottle",
+            "first_seen_sec": 5.87
+        },
+        {
+            "id": 35,
+            "product_name": "bottle",
+            "first_seen_sec": 5.9
+        },
+        {
+            "id": 38,
+            "product_name": "bottle",
+            "first_seen_sec": 6.47
+        },
+        {
+            "id": 39,
+            "product_name": "bottle",
+            "first_seen_sec": 6.47
+        },
+        {
+            "id": 40,
+            "product_name": "bottle",
+            "first_seen_sec": 6.47
+        },
+        {
+            "id": 41,
+            "product_name": "bottle",
+            "first_seen_sec": 6.5
+        },
+        {
+            "id": 44,
+            "product_name": "bottle",
+            "first_seen_sec": 7.07
+        },
+        {
+            "id": 45,
+            "product_name": "bottle",
+            "first_seen_sec": 7.37
+        },
+        {
+            "id": 47,
+            "product_name": "bottle",
+            "first_seen_sec": 7.68
+        },
+        {
+            "id": 50,
+            "product_name": "bottle",
+            "first_seen_sec": 8.31
+        },
+        {
+            "id": 51,
+            "product_name": "bottle",
+            "first_seen_sec": 11.66
+        },
+        {
+            "id": 52,
+            "product_name": "bottle",
+            "first_seen_sec": 12.37
+        },
+        {
+            "id": 54,
+            "product_name": "bottle",
+            "first_seen_sec": 12.77
+        },
+        {
+            "id": 56,
+            "product_name": "bottle",
+            "first_seen_sec": 12.87
+        },
+        {
+            "id": 58,
+            "product_name": "bottle",
+            "first_seen_sec": 12.97
+        },
+        {
+            "id": 93,
+            "product_name": "bottle",
+            "first_seen_sec": 14.55
+        },
+        {
+            "id": 94,
+            "product_name": "bottle",
+            "first_seen_sec": 14.58
+        },
+        {
+            "id": 108,
+            "product_name": "bottle",
+            "first_seen_sec": 14.82
+        }
+    ],
+    "counts": {
+        "bottle": 38
+    },
+    "annotated_video": "output/annotated.mp4"
+}
