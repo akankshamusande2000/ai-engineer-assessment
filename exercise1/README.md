@@ -40,4 +40,3 @@ See [`output/output.json`](output/output.json) and [`output/annotated.mp4`](outp
 ## Tools used
 
 - Ultralytics YOLO11, ByteTrack, OpenCV
-- AI coding assistant: Claude Code (debugging and README)
